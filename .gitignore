@@ -1,0 +1,9 @@
+myenv
+data/postgres
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
